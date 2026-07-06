@@ -1,6 +1,6 @@
 # Hotel Booking System
 
-Next.js 16, React 19 və shadcn/ui (Base UI Nova) ilə qurulmuş çox addımlı otel rezervasiya sihirbazı. İstifadəçi rezervasiya konfiqurasiyasını təyin edir, günlük otel və yemək seçimləri edir, xülasəyə baxır və rezervasiyaları lokal olaraq yadda saxlayır.
+Next.js 16, React 19 və shadcn/ui ilə qurulmuş çox addımlı otel rezervasiya sistemi. İstifadəçi rezervasiya konfiqurasiyasını təyin edir, günlük otel və yemək seçimləri edir, xülasəyə baxır və rezervasiyaları lokal olaraq yadda saxlayır.
 
 ---
 
